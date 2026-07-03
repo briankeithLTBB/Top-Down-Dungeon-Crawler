@@ -1,0 +1,24 @@
+SHARDBOUND — Credits & Licenses
+================================
+
+ART
+  Character sprites, tileset, sword & effect sheets:
+  "Gumdrop Galaxies" by Robocelot
+  https://robocelot.itch.io/
+  License: Creative Commons Attribution 4.0 International (CC-BY 4.0)
+  https://creativecommons.org/licenses/by/4.0/
+  (Enemy, boss, item, and UI art: original, code-drawn.)
+
+MUSIC
+  (pending — Brian Keith)
+
+CODE & DESIGN
+  Built with Claude (Anthropic) for Brian Keith, 2026.
+
+FOLDER GUIDE
+  index.html    — the game (open this to play; keep with assets/)
+  assets/       — runtime files the game loads. Don't rename/remove.
+  assets_src/   — source material archive (packs, masters, references).
+    music/      — drop WAV/AIFF music masters here
+    reference/  — concept and reference images
+    _unused/    — retired files kept for safety; OK to delete
